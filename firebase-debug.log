@@ -1,0 +1,327 @@
+[debug] [2025-03-30T09:38:32.973Z] ----------------------------------------------------------------------
+[debug] [2025-03-30T09:38:32.975Z] Command:       /opt/homebrew/Cellar/node@22/22.14.0/bin/node /opt/homebrew/bin/firebase deploy
+[debug] [2025-03-30T09:38:32.975Z] CLI Version:   14.0.1
+[debug] [2025-03-30T09:38:32.975Z] Platform:      darwin
+[debug] [2025-03-30T09:38:32.975Z] Node Version:  v22.14.0
+[debug] [2025-03-30T09:38:32.975Z] Time:          Sun Mar 30 2025 03:38:32 GMT-0600 (Mountain Daylight Time)
+[debug] [2025-03-30T09:38:32.975Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-03-30T09:38:33.054Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-03-30T09:38:33.054Z] > authorizing via signed-in user (ben@dotjock.com)
+[debug] [2025-03-30T09:38:33.054Z] [iam] checking project turnballco for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-03-30T09:38:33.054Z] Checked if tokens are valid: true, expires at: 1743331006242
+[debug] [2025-03-30T09:38:33.054Z] Checked if tokens are valid: true, expires at: 1743331006242
+[debug] [2025-03-30T09:38:33.055Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions [none]
+[debug] [2025-03-30T09:38:33.055Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions x-goog-quota-user=projects/turnballco
+[debug] [2025-03-30T09:38:33.055Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-03-30T09:38:33.269Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions 200
+[debug] [2025-03-30T09:38:33.270Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-03-30T09:38:33.270Z] Checked if tokens are valid: true, expires at: 1743331006242
+[debug] [2025-03-30T09:38:33.270Z] Checked if tokens are valid: true, expires at: 1743331006242
+[debug] [2025-03-30T09:38:33.270Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/turnballco [none]
+[debug] [2025-03-30T09:38:33.534Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/turnballco 404
+[debug] [2025-03-30T09:38:33.534Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/turnballco {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[debug] [2025-03-30T09:38:33.535Z] Couldn't get project info from firedata for turnballco, trying resource manager. Original error: FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/turnballco had HTTP Error: 404, Requested entity was not found.
+[debug] [2025-03-30T09:38:33.535Z] Checked if tokens are valid: true, expires at: 1743331006242
+[debug] [2025-03-30T09:38:33.535Z] Checked if tokens are valid: true, expires at: 1743331006242
+[debug] [2025-03-30T09:38:33.535Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco [none]
+[debug] [2025-03-30T09:38:33.638Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco 200
+[debug] [2025-03-30T09:38:33.638Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco {"projectNumber":"661497232391","projectId":"turnballco","lifecycleState":"ACTIVE","name":"turnballco","createTime":"2025-03-30T09:20:02.299184Z","parent":{"type":"organization","id":"366528621501"}}
+[debug] [2025-03-30T09:38:33.638Z] the default site does not exist on the Firebase project; asking Hosting.
+[debug] [2025-03-30T09:38:33.638Z] Checked if tokens are valid: true, expires at: 1743331006242
+[debug] [2025-03-30T09:38:33.638Z] Checked if tokens are valid: true, expires at: 1743331006242
+[debug] [2025-03-30T09:38:33.639Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/turnballco/sites pageToken=&pageSize=10
+[debug] [2025-03-30T09:38:34.301Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/turnballco/sites 404
+[debug] [2025-03-30T09:38:34.301Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/turnballco/sites {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[debug] [2025-03-30T09:38:34.303Z] Specified "public" directory "public" does not exist; Deploy to Hosting site "" may fail or be empty.
+[error] 
+[error] Error: Assertion failed: resolving hosting target of a site with no site name or target name. This should have caused an error earlier
+[debug] [2025-03-30T13:30:57.024Z] ----------------------------------------------------------------------
+[debug] [2025-03-30T13:30:57.025Z] Command:       /opt/homebrew/Cellar/node@22/22.14.0/bin/node /opt/homebrew/bin/firebase deploy
+[debug] [2025-03-30T13:30:57.025Z] CLI Version:   14.0.1
+[debug] [2025-03-30T13:30:57.025Z] Platform:      darwin
+[debug] [2025-03-30T13:30:57.025Z] Node Version:  v22.14.0
+[debug] [2025-03-30T13:30:57.025Z] Time:          Sun Mar 30 2025 07:30:57 GMT-0600 (Mountain Daylight Time)
+[debug] [2025-03-30T13:30:57.025Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-03-30T13:30:57.103Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-03-30T13:30:57.103Z] > authorizing via signed-in user (ben@dotjock.com)
+[debug] [2025-03-30T13:30:57.103Z] [iam] checking project turnballco for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-03-30T13:30:57.103Z] Checked if tokens are valid: false, expires at: 1743331006242
+[debug] [2025-03-30T13:30:57.103Z] Checked if tokens are valid: false, expires at: 1743331006242
+[debug] [2025-03-30T13:30:57.103Z] > refreshing access token with scopes: []
+[debug] [2025-03-30T13:30:57.104Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-03-30T13:30:57.104Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-03-30T13:30:57.317Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-03-30T13:30:57.317Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-03-30T13:30:57.333Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions [none]
+[debug] [2025-03-30T13:30:57.333Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions x-goog-quota-user=projects/turnballco
+[debug] [2025-03-30T13:30:57.333Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-03-30T13:30:57.612Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions 200
+[debug] [2025-03-30T13:30:57.612Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-03-30T13:30:57.613Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:30:57.613Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:30:57.614Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/turnballco [none]
+[debug] [2025-03-30T13:30:57.902Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/turnballco 404
+[debug] [2025-03-30T13:30:57.903Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/turnballco {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[debug] [2025-03-30T13:30:57.904Z] Couldn't get project info from firedata for turnballco, trying resource manager. Original error: FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/turnballco had HTTP Error: 404, Requested entity was not found.
+[debug] [2025-03-30T13:30:57.905Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:30:57.905Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:30:57.905Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco [none]
+[debug] [2025-03-30T13:30:58.021Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco 200
+[debug] [2025-03-30T13:30:58.021Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco {"projectNumber":"661497232391","projectId":"turnballco","lifecycleState":"ACTIVE","name":"turnballco","createTime":"2025-03-30T09:20:02.299184Z","parent":{"type":"organization","id":"366528621501"}}
+[debug] [2025-03-30T13:30:58.021Z] the default site does not exist on the Firebase project; asking Hosting.
+[debug] [2025-03-30T13:30:58.021Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:30:58.022Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:30:58.022Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/turnballco/sites pageToken=&pageSize=10
+[debug] [2025-03-30T13:30:58.406Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/turnballco/sites 200
+[debug] [2025-03-30T13:30:58.407Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/turnballco/sites {}
+[info] i  No Hosting site detected. 
+[debug] [2025-03-30T13:30:58.408Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:30:58.408Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:30:58.409Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco [none]
+[debug] [2025-03-30T13:30:58.521Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco 200
+[debug] [2025-03-30T13:30:58.521Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco {"projectNumber":"661497232391","projectId":"turnballco","lifecycleState":"ACTIVE","name":"turnballco","createTime":"2025-03-30T09:20:02.299184Z","parent":{"type":"organization","id":"366528621501"}}
+[debug] [2025-03-30T13:30:58.522Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:30:58.522Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:30:58.522Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites siteId=turnballco&validateOnly=true
+[debug] [2025-03-30T13:30:58.522Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"appId":""}
+[debug] [2025-03-30T13:30:58.913Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites 200
+[debug] [2025-03-30T13:30:58.913Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"name":"projects/661497232391/sites/turnballco","defaultUrl":"https://turnballco.web.app","type":"DEFAULT_SITE"}
+[debug] [2025-03-30T13:32:34.981Z] ----------------------------------------------------------------------
+[debug] [2025-03-30T13:32:34.982Z] Command:       /opt/homebrew/Cellar/node@22/22.14.0/bin/node /opt/homebrew/bin/firebase deploy --only hosting
+[debug] [2025-03-30T13:32:34.982Z] CLI Version:   14.0.1
+[debug] [2025-03-30T13:32:34.982Z] Platform:      darwin
+[debug] [2025-03-30T13:32:34.982Z] Node Version:  v22.14.0
+[debug] [2025-03-30T13:32:34.983Z] Time:          Sun Mar 30 2025 07:32:34 GMT-0600 (Mountain Daylight Time)
+[debug] [2025-03-30T13:32:34.983Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-03-30T13:32:35.067Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-03-30T13:32:35.067Z] > authorizing via signed-in user (ben@dotjock.com)
+[debug] [2025-03-30T13:32:35.067Z] [iam] checking project turnballco for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-03-30T13:32:35.068Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:32:35.068Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:32:35.068Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions [none]
+[debug] [2025-03-30T13:32:35.068Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions x-goog-quota-user=projects/turnballco
+[debug] [2025-03-30T13:32:35.068Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-03-30T13:32:35.294Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions 200
+[debug] [2025-03-30T13:32:35.294Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-03-30T13:32:35.295Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:32:35.295Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:32:35.296Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/turnballco [none]
+[debug] [2025-03-30T13:32:35.555Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/turnballco 404
+[debug] [2025-03-30T13:32:35.555Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/turnballco {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[debug] [2025-03-30T13:32:35.556Z] Couldn't get project info from firedata for turnballco, trying resource manager. Original error: FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/turnballco had HTTP Error: 404, Requested entity was not found.
+[debug] [2025-03-30T13:32:35.557Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:32:35.557Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:32:35.557Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco [none]
+[debug] [2025-03-30T13:32:35.677Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco 200
+[debug] [2025-03-30T13:32:35.678Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco {"projectNumber":"661497232391","projectId":"turnballco","lifecycleState":"ACTIVE","name":"turnballco","createTime":"2025-03-30T09:20:02.299184Z","parent":{"type":"organization","id":"366528621501"}}
+[debug] [2025-03-30T13:32:35.678Z] the default site does not exist on the Firebase project; asking Hosting.
+[debug] [2025-03-30T13:32:35.678Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:32:35.678Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:32:35.679Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/turnballco/sites pageToken=&pageSize=10
+[debug] [2025-03-30T13:32:36.006Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/turnballco/sites 200
+[debug] [2025-03-30T13:32:36.006Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/turnballco/sites {}
+[info] i  No Hosting site detected. 
+[debug] [2025-03-30T13:32:36.007Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:32:36.007Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:32:36.007Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco [none]
+[debug] [2025-03-30T13:32:36.128Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco 200
+[debug] [2025-03-30T13:32:36.128Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco {"projectNumber":"661497232391","projectId":"turnballco","lifecycleState":"ACTIVE","name":"turnballco","createTime":"2025-03-30T09:20:02.299184Z","parent":{"type":"organization","id":"366528621501"}}
+[debug] [2025-03-30T13:32:36.128Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:32:36.128Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:32:36.128Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites siteId=turnballco&validateOnly=true
+[debug] [2025-03-30T13:32:36.128Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"appId":""}
+[debug] [2025-03-30T13:32:36.577Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites 200
+[debug] [2025-03-30T13:32:36.577Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"name":"projects/661497232391/sites/turnballco","defaultUrl":"https://turnballco.web.app","type":"DEFAULT_SITE"}
+[debug] [2025-03-30T13:33:19.929Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:33:19.929Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:33:19.929Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites siteId=turnballco-web.web.app
+[debug] [2025-03-30T13:33:19.930Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"appId":""}
+[debug] [2025-03-30T13:33:20.632Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites 400
+[debug] [2025-03-30T13:33:20.632Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"error":{"code":400,"message":"Invalid name: `turnballco-web.web.app` is invalid; try something like `turnballco-web-web-app` instead","status":"INVALID_ARGUMENT"}}
+[warn] ⚠  Invalid name: `turnballco-web.web.app` is invalid; try something like `turnballco-web-web-app` instead 
+[debug] [2025-03-30T13:33:49.482Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:33:49.482Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:33:49.482Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites siteId=turnbakk-co-3423dews
+[debug] [2025-03-30T13:33:49.482Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"appId":""}
+[debug] [2025-03-30T13:33:49.983Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites 404
+[debug] [2025-03-30T13:33:49.983Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[warn] ⚠  Request to https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites?siteId=turnbakk-co-3423dews had HTTP Error: 404, Requested entity was not found. 
+[debug] [2025-03-30T13:36:31.885Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:36:31.886Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:36:31.887Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites siteId=%5D
+[debug] [2025-03-30T13:36:31.887Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"appId":""}
+[debug] [2025-03-30T13:36:32.304Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites 400
+[debug] [2025-03-30T13:36:32.305Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"error":{"code":400,"message":"Invalid name: `]` is invalid; try something like `` instead","status":"INVALID_ARGUMENT"}}
+[warn] ⚠  Invalid name: `]` is invalid; try something like `` instead 
+[debug] [2025-03-30T13:47:39.356Z] ----------------------------------------------------------------------
+[debug] [2025-03-30T13:47:39.357Z] Command:       /opt/homebrew/Cellar/node@22/22.14.0/bin/node /opt/homebrew/bin/firebase deploy --only hosting
+[debug] [2025-03-30T13:47:39.357Z] CLI Version:   14.0.1
+[debug] [2025-03-30T13:47:39.357Z] Platform:      darwin
+[debug] [2025-03-30T13:47:39.358Z] Node Version:  v22.14.0
+[debug] [2025-03-30T13:47:39.358Z] Time:          Sun Mar 30 2025 07:47:39 GMT-0600 (Mountain Daylight Time)
+[debug] [2025-03-30T13:47:39.358Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-03-30T13:47:39.435Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-03-30T13:47:39.435Z] > authorizing via signed-in user (ben@dotjock.com)
+[debug] [2025-03-30T13:47:39.435Z] [iam] checking project turnballco for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-03-30T13:47:39.436Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:47:39.436Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:47:39.436Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions [none]
+[debug] [2025-03-30T13:47:39.436Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions x-goog-quota-user=projects/turnballco
+[debug] [2025-03-30T13:47:39.436Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-03-30T13:47:39.608Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions 200
+[debug] [2025-03-30T13:47:39.608Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-03-30T13:47:39.609Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:47:39.609Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:47:39.609Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/turnballco [none]
+[debug] [2025-03-30T13:47:39.884Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/turnballco 404
+[debug] [2025-03-30T13:47:39.884Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/turnballco {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[debug] [2025-03-30T13:47:39.885Z] Couldn't get project info from firedata for turnballco, trying resource manager. Original error: FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/turnballco had HTTP Error: 404, Requested entity was not found.
+[debug] [2025-03-30T13:47:39.885Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:47:39.885Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:47:39.885Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco [none]
+[debug] [2025-03-30T13:47:39.986Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco 200
+[debug] [2025-03-30T13:47:39.987Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco {"projectNumber":"661497232391","projectId":"turnballco","lifecycleState":"ACTIVE","name":"turnballco","createTime":"2025-03-30T09:20:02.299184Z","parent":{"type":"organization","id":"366528621501"}}
+[debug] [2025-03-30T13:47:39.987Z] the default site does not exist on the Firebase project; asking Hosting.
+[debug] [2025-03-30T13:47:39.987Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:47:39.987Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:47:39.988Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/turnballco/sites pageToken=&pageSize=10
+[debug] [2025-03-30T13:47:40.766Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/turnballco/sites 200
+[debug] [2025-03-30T13:47:40.767Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/turnballco/sites {}
+[info] i  No Hosting site detected. 
+[debug] [2025-03-30T13:47:40.768Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:47:40.769Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:47:40.769Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco [none]
+[debug] [2025-03-30T13:47:40.851Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco 200
+[debug] [2025-03-30T13:47:40.851Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco {"projectNumber":"661497232391","projectId":"turnballco","lifecycleState":"ACTIVE","name":"turnballco","createTime":"2025-03-30T09:20:02.299184Z","parent":{"type":"organization","id":"366528621501"}}
+[debug] [2025-03-30T13:47:40.851Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:47:40.852Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:47:40.852Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites siteId=turnballco&validateOnly=true
+[debug] [2025-03-30T13:47:40.852Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"appId":""}
+[debug] [2025-03-30T13:47:41.792Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites 200
+[debug] [2025-03-30T13:47:41.792Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"name":"projects/661497232391/sites/turnballco","defaultUrl":"https://turnballco.web.app","type":"DEFAULT_SITE"}
+[debug] [2025-03-30T13:47:45.089Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:47:45.090Z] Checked if tokens are valid: true, expires at: 1743345056317
+[debug] [2025-03-30T13:47:45.090Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites siteId=turnballco
+[debug] [2025-03-30T13:47:45.090Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"appId":""}
+[debug] [2025-03-30T13:47:45.868Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites 404
+[debug] [2025-03-30T13:47:45.869Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[warn] ⚠  Request to https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites?siteId=turnballco had HTTP Error: 404, Requested entity was not found. 
+[debug] [2025-03-31T06:32:44.787Z] Checked if tokens are valid: false, expires at: 1743345056317
+[debug] [2025-03-31T06:32:44.788Z] Checked if tokens are valid: false, expires at: 1743345056317
+[debug] [2025-03-31T06:32:44.789Z] > refreshing access token with scopes: []
+[debug] [2025-03-31T06:32:44.791Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-03-31T06:32:44.791Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-03-31T06:32:44.985Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-03-31T06:32:44.985Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-03-31T06:32:45.005Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites siteId=xzzxZ%C2%B8%E2%89%88%C2%B8%CB%9BZZZ+
+[debug] [2025-03-31T06:32:45.005Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"appId":""}
+[debug] [2025-03-31T06:32:45.995Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites 400
+[debug] [2025-03-31T06:32:45.995Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"error":{"code":400,"message":"Invalid name: `xzzxz¸≈¸˛zzz ` is invalid; try something like `xzzxzzzz` instead","status":"INVALID_ARGUMENT"}}
+[warn] ⚠  Invalid name: `xzzxz¸≈¸˛zzz ` is invalid; try something like `xzzxzzzz` instead 
+[debug] [2025-03-31T06:32:46.001Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:32:46.001Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:32:46.001Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites siteId=xzzxzzzz
+[debug] [2025-03-31T06:32:46.001Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"appId":""}
+[debug] [2025-03-31T06:32:46.875Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites 404
+[debug] [2025-03-31T06:32:46.875Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[warn] ⚠  Request to https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites?siteId=xzzxzzzz had HTTP Error: 404, Requested entity was not found. 
+[debug] [2025-03-31T06:33:52.094Z] ----------------------------------------------------------------------
+[debug] [2025-03-31T06:33:52.095Z] Command:       /opt/homebrew/Cellar/node@22/22.14.0/bin/node /opt/homebrew/bin/firebase deploy --only hosting
+[debug] [2025-03-31T06:33:52.095Z] CLI Version:   14.0.1
+[debug] [2025-03-31T06:33:52.095Z] Platform:      darwin
+[debug] [2025-03-31T06:33:52.095Z] Node Version:  v22.14.0
+[debug] [2025-03-31T06:33:52.096Z] Time:          Mon Mar 31 2025 00:33:52 GMT-0600 (Mountain Daylight Time)
+[debug] [2025-03-31T06:33:52.096Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-03-31T06:33:52.174Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-03-31T06:33:52.174Z] > authorizing via signed-in user (ben@dotjock.com)
+[debug] [2025-03-31T06:33:52.174Z] [iam] checking project turnballco for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-03-31T06:33:52.174Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:33:52.175Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:33:52.175Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions [none]
+[debug] [2025-03-31T06:33:52.175Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions x-goog-quota-user=projects/turnballco
+[debug] [2025-03-31T06:33:52.175Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-03-31T06:33:52.351Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions 200
+[debug] [2025-03-31T06:33:52.351Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/turnballco:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-03-31T06:33:52.352Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:33:52.352Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:33:52.352Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/turnballco [none]
+[debug] [2025-03-31T06:33:52.691Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/turnballco 404
+[debug] [2025-03-31T06:33:52.691Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/turnballco {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[debug] [2025-03-31T06:33:52.692Z] Couldn't get project info from firedata for turnballco, trying resource manager. Original error: FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/turnballco had HTTP Error: 404, Requested entity was not found.
+[debug] [2025-03-31T06:33:52.693Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:33:52.693Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:33:52.693Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco [none]
+[debug] [2025-03-31T06:33:52.788Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco 200
+[debug] [2025-03-31T06:33:52.789Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco {"projectNumber":"661497232391","projectId":"turnballco","lifecycleState":"ACTIVE","name":"turnballco","createTime":"2025-03-30T09:20:02.299184Z","parent":{"type":"organization","id":"366528621501"}}
+[debug] [2025-03-31T06:33:52.789Z] the default site does not exist on the Firebase project; asking Hosting.
+[debug] [2025-03-31T06:33:52.789Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:33:52.789Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:33:52.790Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/turnballco/sites pageToken=&pageSize=10
+[debug] [2025-03-31T06:33:53.563Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/turnballco/sites 200
+[debug] [2025-03-31T06:33:53.563Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/turnballco/sites {}
+[info] i  No Hosting site detected. 
+[debug] [2025-03-31T06:33:53.564Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:33:53.564Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:33:53.564Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco [none]
+[debug] [2025-03-31T06:33:53.673Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco 200
+[debug] [2025-03-31T06:33:53.673Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/turnballco {"projectNumber":"661497232391","projectId":"turnballco","lifecycleState":"ACTIVE","name":"turnballco","createTime":"2025-03-30T09:20:02.299184Z","parent":{"type":"organization","id":"366528621501"}}
+[debug] [2025-03-31T06:33:53.674Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:33:53.674Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:33:53.674Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites siteId=turnballco&validateOnly=true
+[debug] [2025-03-31T06:33:53.674Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"appId":""}
+[debug] [2025-03-31T06:33:54.578Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites 200
+[debug] [2025-03-31T06:33:54.578Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"name":"projects/661497232391/sites/turnballco","defaultUrl":"https://turnballco.web.app","type":"DEFAULT_SITE"}
+[debug] [2025-03-31T06:33:55.720Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:33:55.720Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:33:55.720Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites siteId=turnballco
+[debug] [2025-03-31T06:33:55.720Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"appId":""}
+[debug] [2025-03-31T06:33:56.628Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites 404
+[debug] [2025-03-31T06:33:56.628Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[warn] ⚠  Request to https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites?siteId=turnballco had HTTP Error: 404, Requested entity was not found. 
+[debug] [2025-03-31T06:34:25.908Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:34:25.908Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:34:25.908Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites siteId=turnballco
+[debug] [2025-03-31T06:34:25.908Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"appId":""}
+[debug] [2025-03-31T06:34:26.939Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites 404
+[debug] [2025-03-31T06:34:26.940Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[warn] ⚠  Request to https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites?siteId=turnballco had HTTP Error: 404, Requested entity was not found. 
+[debug] [2025-03-31T06:34:30.294Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:34:30.294Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:34:30.294Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites siteId=turnballco
+[debug] [2025-03-31T06:34:30.294Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"appId":""}
+[debug] [2025-03-31T06:34:31.137Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites 404
+[debug] [2025-03-31T06:34:31.138Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[warn] ⚠  Request to https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites?siteId=turnballco had HTTP Error: 404, Requested entity was not found. 
+[debug] [2025-03-31T06:34:44.172Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:34:44.172Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:34:44.173Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites siteId=turnballco-543213245675
+[debug] [2025-03-31T06:34:44.173Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"appId":""}
+[debug] [2025-03-31T06:34:45.165Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites 404
+[debug] [2025-03-31T06:34:45.165Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[warn] ⚠  Request to https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites?siteId=turnballco-543213245675 had HTTP Error: 404, Requested entity was not found. 
+[debug] [2025-03-31T06:35:02.178Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:35:02.179Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:35:02.179Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites siteId=turnballco-543213245675.web.app
+[debug] [2025-03-31T06:35:02.179Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"appId":""}
+[debug] [2025-03-31T06:35:02.847Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites 400
+[debug] [2025-03-31T06:35:02.847Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"error":{"code":400,"message":"Invalid name: `turnballco-543213245675.web.app` is invalid; try something like `turnballco-543213245675-web-app` instead","status":"INVALID_ARGUMENT"}}
+[warn] ⚠  Invalid name: `turnballco-543213245675.web.app` is invalid; try something like `turnballco-543213245675-web-app` instead 
+[debug] [2025-03-31T06:38:37.073Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:38:37.074Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:38:37.074Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites siteId=turnballco-455406
+[debug] [2025-03-31T06:38:37.075Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"appId":""}
+[debug] [2025-03-31T06:38:38.043Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites 404
+[debug] [2025-03-31T06:38:38.043Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[warn] ⚠  Request to https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites?siteId=turnballco-455406 had HTTP Error: 404, Requested entity was not found. 
+[debug] [2025-03-31T06:38:57.063Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:38:57.063Z] Checked if tokens are valid: true, expires at: 1743406363985
+[debug] [2025-03-31T06:38:57.064Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites siteId=turnballco
+[debug] [2025-03-31T06:38:57.064Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"appId":""}
+[debug] [2025-03-31T06:38:58.094Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites 404
+[debug] [2025-03-31T06:38:58.095Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[warn] ⚠  Request to https://firebasehosting.googleapis.com/v1beta1/projects/661497232391/sites?siteId=turnballco had HTTP Error: 404, Requested entity was not found. 
